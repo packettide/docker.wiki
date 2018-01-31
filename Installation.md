@@ -1,5 +1,3 @@
-# Installation
-
 ## Environment Note
 
 - Your code MUST live in `/code` at the root of your hard drive (not /Users/[youruser]/code). This is for consistency among developers. We may change this in the future but for now, that's how it is.
