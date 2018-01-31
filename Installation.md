@@ -25,4 +25,4 @@ if(substr($_SERVER['HTTP_HOST'], -10) === '.localhost' || substr($_SERVER['HTTP_
 ```
 
 ## Usage
-Head on over to our [Usage / Kitematic](Usage---Kitematic) page.
+Head on over to our [Usage](Usage) page.
