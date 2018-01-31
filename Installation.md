@@ -15,3 +15,6 @@
   - ln -sf /code/docker/devstack.sh /usr/local/bin/devstack
 
 (* There are / were features in Edge that we're not sure if they rolled into the main release channel so for now, we recommend installing the Edge version)
+
+## Usage
+Head on over to our [Usage / Kitematic](Usage---Kitematic) page.
