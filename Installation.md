@@ -1,0 +1,19 @@
+# Installation
+
+## Environment Note
+
+- Your code MUST live in `/code` at the root of your hard drive (not /Users/[youruser]/code). This is for consistency among developers. We may change this in the future but for now, that's how it is.
+
+## Installation Steps
+- Install [Docker CE for Mac (Edge channel*)](https://www.docker.com/products/docker#/mac)
+- Run Docker
+- Edit `Docker Preferences > File Sharing` and add your `/code` folder
+- Remove `/Users` from File Sharing
+- Do **NOT** remove any other existing shared folders
+- Click "Apply and Restart" button
+- Install Kitematic from the Docker menu item (DO NOT download Docker Toolbox!)
+- Clone this repo into `/code/docker`
+- Make the script globally accessible by creating a symlink using the following terminal command
+  - ln -sf /code/docker/devstack.sh /usr/local/bin/devstack
+
+(* There are / were features in Edge that we're not sure if they rolled into the main release channel so for now, we recommend installing the Edge version)
