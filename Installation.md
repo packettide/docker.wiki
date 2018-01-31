@@ -16,5 +16,13 @@
 
 (* There are / were features in Edge that we're not sure if they rolled into the main release channel so for now, we recommend installing the Edge version)
 
+#### Database Overrides for ExpressionEngine sites
+When you change your devstack, it changes the connection details for your database. To make it so you don't have to edit your ExpressionEngine config each time, you can just include that file in your `database.php`, `config.php`, or master config at the bottom like so:
+```
+if(substr($_SERVER['HTTP_HOST'], -10) === '.localhost' || substr($_SERVER['HTTP_HOST'], -5) === '.test') {
+    include FCPATH.'_docker/docker.database.php';
+}
+```
+
 ## Usage
 Head on over to our [Usage / Kitematic](Usage---Kitematic) page.
