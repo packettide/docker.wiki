@@ -23,8 +23,10 @@
 When you change your devstack, it changes the connection details for your database. To make it so you don't have to edit your ExpressionEngine config each time, you can just include that file in your `database.php`, `config.php`, or master config at the bottom like so:
 ```
 if (
+	substr($_SERVER['HTTP_HOST'], -9) === '.ngrok.io' ||
 	substr($_SERVER['HTTP_HOST'], -10) === '.localhost' ||
 	substr($_SERVER['HTTP_HOST'], -5) === '.test' ||
+	substr(parse_url($_SERVER['HTTP_HOST'], PHP_URL_HOST), -9) === '.ngrok.io' ||
 	substr(parse_url($_SERVER['HTTP_HOST'], PHP_URL_HOST), -10) === '.localhost' ||
 	substr(parse_url($_SERVER['HTTP_HOST'], PHP_URL_HOST), -5) === '.test'
 ) {
