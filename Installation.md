@@ -13,8 +13,9 @@
   - From the Docker menu item or this URL
     - https://github.com/docker/kitematic/releases
   - **DO NOT download Docker Toolbox!**
-- Clone this repo into `/code/docker` (not the wiki)
-  - `git@github.com:packettide/docker.git`
+- Clone this repo (not the wiki) into `/code/docker`
+  - SSH: `git@github.com:packettide/docker.git`
+  - HTTPS: `https://github.com/packettide/docker.git`
 - Make the script globally accessible by creating a symlink using the following terminal command
   - ln -sf /code/docker/devstack.sh /usr/local/bin/devstack
     - You may have to use `su` to have enough privileges to create this symlink
