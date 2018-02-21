@@ -9,7 +9,9 @@
 - Remove `/Users` from File Sharing
 - Do **NOT** remove any other existing shared folders
 - Click "Apply and Restart" button
-- Install Kitematic from the Docker menu item (DO NOT download Docker Toolbox!)
+- Install Kitematic
+  - From the Docker menu item or this URL
+  - **DO NOT download Docker Toolbox!**
 - Clone this repo into `/code/docker`
 - Make the script globally accessible by creating a symlink using the following terminal command
   - ln -sf /code/docker/devstack.sh /usr/local/bin/devstack
