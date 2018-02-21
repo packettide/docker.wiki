@@ -16,6 +16,7 @@
 - Clone this repo into `/code/docker`
 - Make the script globally accessible by creating a symlink using the following terminal command
   - ln -sf /code/docker/devstack.sh /usr/local/bin/devstack
+    - You may have to use `su` to have enough privileges to create this symlink
 
 (* There are / were features in Edge that we're not sure if they rolled into the main release channel so for now, we recommend installing the Edge version)
 
