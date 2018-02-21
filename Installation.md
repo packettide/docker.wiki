@@ -3,7 +3,7 @@
 - Your code MUST live in `/code` at the root of your hard drive (not /Users/[youruser]/code). This is for consistency among developers. We may change this in the future but for now, that's how it is.
 
 ## Installation Steps
-- Install [Docker CE for Mac (Edge channel*)](https://www.docker.com/products/docker#/mac)
+- Install [Docker CE for Mac (**Stable channel**)](https://www.docker.com/products/docker#/mac)
 - Run Docker
 - Edit `Docker Preferences > File Sharing` and add your `/code` folder
 - Remove `/Users` from File Sharing
