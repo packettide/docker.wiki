@@ -6,7 +6,7 @@
 - Install [Docker CE for Mac (**Stable channel**)](https://www.docker.com/products/docker#/mac)
 - Run Docker
 - Edit `Docker Preferences > File Sharing` and add your `/code` folder
-- Remove `/Users` from File Sharing
+- Remove `/Users` and `/Volumes` from File Sharing
 - Do **NOT** remove any other existing shared folders
 - Click "Apply and Restart" button
 - Install Kitematic
