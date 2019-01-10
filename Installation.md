@@ -1,4 +1,4 @@
-[Click here for instructions on setting up Docker](Docker Installation Instructions)
+[Click here for instructions on setting up Docker](Docker-Installation-Instructions)
 
 ## Docker Dev Stack Installation
 - Clone this repo (not the wiki) onto your computer
