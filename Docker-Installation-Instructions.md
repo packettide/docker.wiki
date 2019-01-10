@@ -1,0 +1,11 @@
+If you have docker setup already, you can skip this section.
+- Install [Docker CE for Mac (**Stable channel**)](https://www.docker.com/products/docker#/mac)
+- Run Docker
+- Edit `Docker Preferences > File Sharing` and add the folder that contains your site(s) code
+- Remove `/Users` and `/Volumes` from File Sharing
+- Do **NOT** remove any other existing shared folders
+- Click "Apply and Restart" button
+- Install Kitematic
+  - From the Docker menu item or this URL
+    - https://github.com/docker/kitematic/releases
+  - **DO NOT download Docker Toolbox!**
